@@ -28,6 +28,7 @@ describe("Scrolling Portfolio Shell & Professional Content", () => {
     });
 
     expect(screen.getByText(/Smart Agriculture – Crop Yield Prediction/i)).toBeInTheDocument();
+    expect(screen.getByText(/AI Agent Performance & Memory Analytics/i)).toBeInTheDocument();
 
     const soundBtn = screen.getByRole("button", { name: /mute ui interaction sounds/i });
     expect(soundBtn).toHaveAttribute("aria-pressed", "true");
