@@ -148,14 +148,14 @@ export const FEATURED_PROJECTS: CaseStudyProject[] = [
     title: "Power BI Sales Analytics Capstone",
     subtitle: "Executive Revenue, Margin & Time-Intelligence Reporting",
     imageUrl: "/images/projects/power-bi-sales-output.png",
-    imageAlt: "Power BI Sales Analytics Capstone dashboard output showing 9.19M total revenue, profit margin, MoM growth matrix, and category treemap",
+    imageAlt: "Power BI Sales Analytics Capstone dashboard output",
     category: "Data Analytics",
     description:
       "Built an interactive Power BI business intelligence suite consolidating revenue, profit, cost, order volume, and customer behavior into a unified decision-making workspace.",
     problem:
       "Commercial metrics across regions, product categories, and monthly periods lived in separate flat tables without standardized time-intelligence comparisons or margin visibility.",
     contribution:
-      "Modeled the transactional dataset in Power BI and authored dynamic DAX measures for Year-to-Date (YTD) revenue, Previous-Month revenue, Month-over-Month (MoM) growth, and regional profitability breakdowns.",
+      "Modeled the transactional dataset in Power BI and authored dynamic DAX measures for Year-to-Date revenue, Previous-Month revenue, Month-over-Month growth, and regional profitability breakdowns.",
     architecture: [
       "Cleaned transactional commerce tables and established consistent date and product-category keys",
       "Authored reusable DAX measures for YTD, prior-period tracking, MoM % delta, and profit ratio",
@@ -163,7 +163,7 @@ export const FEATURED_PROJECTS: CaseStudyProject[] = [
     ],
     deliverables: [
       "Executive KPI overview with dynamic YTD vs. prior-month comparisons",
-      "Regional & category profitability variance visuals",
+      "Regional and category profitability variance visuals",
       "Interactive slicer architecture for leadership exploration",
     ],
     stack: ["Power BI", "DAX", "Data Modeling", "KPI Design", "Business Intelligence"],
@@ -173,7 +173,7 @@ export const FEATURED_PROJECTS: CaseStudyProject[] = [
       { label: "Focus", value: "Margin & Growth" },
     ],
     githubUrl: "https://github.com/Indhuraj-DataEngineering/power-bi-sales-analytics-capstone",
-    liveDemoNote: "Repository hosts PBIX documentation & analytical walkthrough.",
+    liveDemoNote: "Repository hosts PBIX documentation and analytical walkthrough.",
     accent: "analytics",
   },
   {
@@ -182,18 +182,18 @@ export const FEATURED_PROJECTS: CaseStudyProject[] = [
     title: "Sales Performance & Interactive Excel Suite",
     subtitle: "9,994-Record Cleaning, PivotTable Modeling & KPI Workbook",
     imageUrl: "/images/projects/excel-sales-output.png",
-    imageAlt: "Excel Sales Performance Dashboard output showing KPI summary cards, PivotTables, and category, state, and monthly trend charts",
+    imageAlt: "Excel Sales Performance Dashboard output",
     category: "Data Analytics",
     description:
       "Cleaned, audited, and analyzed 9,994 multi-year sales records in Microsoft Excel to uncover category margins, state-level demand pockets, and seasonal revenue patterns.",
     problem:
-      "Raw retail order exports contained inconsistent formatting, category sprawl, and zero unified KPI summaries for comparing state-level revenue against net profitability.",
+      "Raw retail order exports contained inconsistent formatting, category sprawl, and no unified KPI summaries for comparing state-level revenue against net profitability.",
     contribution:
       "Executed full spreadsheet data hygiene, constructed multi-dimensional PivotTables for total sales, profit, quantity, and profit margin, and assembled a slicer-driven interactive dashboard.",
     architecture: [
       "Audited 9,994 rows for data-type consistency, duplicate anomalies, and standardized state/category fields",
-      "Built calculated fields and PivotTables summarizing revenue, units sold, profit, and margin %",
-      "Connected dynamic slicers across category, state, and monthly trend charts for self-serve filtering",
+      "Built calculated fields and PivotTables summarizing revenue, units sold, profit, and margin",
+      "Connected dynamic slicers across category, state, and monthly trend charts",
     ],
     deliverables: [
       "Normalized 9,994-record workbook with formula-driven KPI cards",
@@ -216,7 +216,7 @@ export const FEATURED_PROJECTS: CaseStudyProject[] = [
     title: "Tamil Movie Recommendation System",
     subtitle: "Pandas Feature Pipeline, Scikit-learn Similarity & Streamlit UI",
     imageUrl: "/images/projects/tamil-movie-recommender-output.png",
-    imageAlt: "Tamil Movie Recommender Streamlit web interface displaying genre filters and movie recommendations for Leo (2023)",
+    imageAlt: "Tamil Movie Recommender Streamlit web interface",
     category: "Data Science",
     description:
       "Engineered an interactive recommendation application processing Tamil cinema metadata and user-rating datasets with Pandas, Scikit-learn, and a deployed Streamlit web interface.",
@@ -227,12 +227,12 @@ export const FEATURED_PROJECTS: CaseStudyProject[] = [
     architecture: [
       "Cleaned and normalized Tamil film titles, genre tags, and rating features using Pandas",
       "Vectorized film metadata and computed similarity rankings with Scikit-learn",
-      "Built and deployed an interactive Streamlit front-end for real-time query & discovery",
+      "Built and deployed an interactive Streamlit front-end",
     ],
     deliverables: [
       "Clean feature-engineered Tamil movie dataset pipeline",
       "Scikit-learn recommendation scoring engine",
-      "Interactive Streamlit web interface for user-facing movie discovery",
+      "Interactive Streamlit web interface",
     ],
     stack: ["Python", "Pandas", "Scikit-learn", "Streamlit", "EDA"],
     metrics: [
@@ -251,23 +251,23 @@ export const FEATURED_PROJECTS: CaseStudyProject[] = [
     title: "Smart Agriculture – Crop Yield Prediction",
     subtitle: "AgriPredict · 19,689-Record Regression Pipeline, Flask UI & Render Deployment",
     imageUrl: "/images/projects/smart-agriculture-ml-output.png",
-    imageAlt: "AgriPredict Smart Agriculture live Flask web application showing the Crop Yield Predictor interface",
+    imageAlt: "AgriPredict Smart Agriculture live Flask web application",
     badgeLabel: "End-to-End ML · Live Flask App",
     category: "Data Science",
     description:
-      "Built an end-to-end Machine Learning regression app (AgriPredict) predicting crop yield across 19,689 historical agricultural records using Random Forest Regression (R² 0.9799), deployed with Flask on Render.",
+      "Built an end-to-end Machine Learning regression app predicting crop yield across 19,689 historical agricultural records using Random Forest Regression (R² 0.9799), deployed with Flask on Render.",
     problem:
       "Crop yield varies widely by crop type, cultivation year, season, state, rainfall, and agro-input intensity, requiring outlier hygiene and leakage-free feature engineering before reliable prediction.",
     contribution:
-      "Cleaned and analyzed 19,689 records, treated outliers, engineered Fertilizer_per_Area and Pesticide_per_Area, excluded Production to prevent target leakage, benchmarked 4 regression models, and shipped a Flask prediction app on Render.",
+      "Cleaned and analyzed 19,689 records, treated outliers, engineered area-normalized features, excluded Production to prevent target leakage, benchmarked four regression models, and shipped a Flask prediction app.",
     architecture: [
-      "Cleaned 19,689 historical crop records across 8 operational inputs while excluding Production to prevent target leakage",
-      "Engineered area-normalized features (Fertilizer_per_Area, Pesticide_per_Area) and benchmarked Linear Regression, Decision Tree, Random Forest, and Gradient Boosting",
-      "Selected Random Forest Regressor (MAE: 9.4895, RMSE: 127.0180, R²: 0.9799) over tuned variants and served live predictions via Flask + Joblib on Render",
+      "Cleaned 19,689 historical crop records while excluding Production to prevent target leakage",
+      "Engineered Fertilizer_per_Area and Pesticide_per_Area features",
+      "Selected Random Forest Regressor (MAE: 9.4895, RMSE: 127.0180, R²: 0.9799) and deployed via Flask",
     ],
     deliverables: [
-      "Modular src/ ML workflow covering EDA, outlier treatment, training, and tuning",
-      "4-model regression comparison selecting Random Forest (R² 0.9799)",
+      "Modular ML workflow covering EDA, outlier treatment, training, and tuning",
+      "Four-model regression comparison selecting Random Forest",
       "Live Flask prediction web application deployed on Render",
     ],
     stack: ["Python", "Pandas", "NumPy", "Scikit-learn", "Flask", "Joblib", "Render"],
@@ -281,6 +281,41 @@ export const FEATURED_PROJECTS: CaseStudyProject[] = [
     liveDemoNote:
       "Live Flask ML app deployed on Render alongside full modular source code on GitHub. Metrics reflect project evaluation data.",
     accent: "agriculture",
+  },
+  {
+    id: "ai-agent-performance-memory-analytics",
+    index: "05",
+    title: "AI Agent Performance & Memory Analytics",
+    subtitle: "LongMemEval-V2 · SQL Analytics & Power BI",
+    imageUrl: "/images/projects/ai-agent-performance-memory-analytics.png",
+    imageAlt: "AI Agent Performance and Memory Analytics dashboard",
+    category: "Data Analytics",
+    description:
+      "Analyzed AI agent task execution using LongMemEval-V2 benchmark questions and trajectory records. Built a relational MySQL database and Power BI dashboard to investigate success rates, failures, execution efficiency, and environment-wise performance.",
+    problem:
+      "Evaluating AI agent reliability requires understanding task outcomes, execution steps, and performance differences across web and enterprise environments.",
+    contribution:
+      "Designed a relational MySQL database, analyzed benchmark and trajectory data, developed SQL queries, and built a Power BI dashboard for agent performance investigation.",
+    architecture: [
+      "Structured benchmark questions, trajectories, and trajectory states into relational MySQL tables",
+      "Developed SQL queries for overall success rates, failure analysis, domain comparisons, and execution efficiency",
+      "Compared agent performance across WebArena and WorkArena environments",
+    ],
+    deliverables: [
+      "Relational MySQL database with three analytical tables",
+      "SQL queries for overall, domain-wise, and environment-wise performance",
+      "Power BI dashboard for AI agent performance analysis",
+    ],
+    stack: ["Python", "MySQL", "SQL", "Power BI", "Data Analytics"],
+    metrics: [
+      { label: "Benchmark Questions", value: "451" },
+      { label: "Agent Trajectories", value: "1,870" },
+      { label: "Observed Success Rate", value: "46.36%" },
+    ],
+    githubUrl: "https://github.com/Indhuraj-DataEngineering/AI-Agent-Performance-Memory-Analytics",
+    liveDemoNote:
+      "SQL source code and project documentation are available on GitHub. Power BI dashboard is not included in the repository.",
+    accent: "analytics",
   },
 ];
 
@@ -309,7 +344,7 @@ export const EXPERIENCE_ITEMS: ExperienceItem[] = [
       "Applied machine learning techniques to analyze sensor data and identify potential safety hazards in LPG and biogas stove systems.",
       "Developed automation code to trigger alerts and activate gas shutoff based on detected conditions.",
       "Implemented AI-based monitoring to track gas, smoke, flame, and human-presence sensor readings.",
-      "Evaluated system responses during testing and documented observations to assess monitoring and automation performance.",
+      "Evaluated system responses during testing and documented observations.",
     ],
   },
 ];
